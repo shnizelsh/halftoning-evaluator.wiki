@@ -10,8 +10,10 @@ The following figure describes the high-level design of the simulator:
 
 
 The user can configure the exact parameters to be used during the simulation process. The following settings can be defined:
-1.	The Algorithms list –allows the user to choose the algorithms under test or adds its own algorithm.
-2.	The Configuration – the exact parameters during the test. The following table describes the configurable parameters:
+
+1. The Algorithms list –allows the user to choose the algorithms under test or adds its own algorithm.
+
+2. The Configuration – the exact parameters during the test. The following table describes the configurable parameters:
 
 * dpi - The Dot Per Inch (DPI) which is being used during the printing process
 * print_size_inches - The actual print (paper) size (in inches) in both axis.
@@ -22,8 +24,7 @@ The user can configure the exact parameters to be used during the simulation pro
 * max_shifting - This parameter defines the maximal pixels shifting when simulating color plane misregistration 
 * icc - This parameter defines the ICC profile to be used during color conversions (see more information in section 2.1).
 
-
-3.	The Dataset –allows the user to modify the testing dataset of images containing both natural images and plain single color images.
+3.The Dataset – allows the user to modify the testing dataset of images containing both natural images and plain single color images.
 
 During the simulation the configured halftoning algorithms will run on the defined images sequentially. The built-in printer model will simulate the printing process including the requested printing distortions and its parameters. The following distortions are implemented:
 •	Dot size variation
@@ -44,7 +45,9 @@ More detailed information about the simulator can be found on the thesis documen
 ## System Requirements
  
 CPU: Intel i5 or equivalent
+
 RAM: 8 GB, (16 GB or above recommended)
+
 MATLAB R2013a or a newer version with image processing and signal processing toolboxes.
 
 
@@ -80,9 +83,10 @@ The Simulator contains a default algorithms list, including algorithms from the 
 
 Review get_default_config.m file to see the default values for the various parameters.
 You may want to modify a few of them according to your needs. 
-Source code and additional information
+Source code and additional information:
 
 https://github.com/shnizelsh/halftoning-evaluator/
+
 https://github.com/shnizelsh/halftoning-evaluator/wiki
 
 ### Author:
