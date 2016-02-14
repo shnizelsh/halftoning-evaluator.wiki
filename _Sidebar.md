@@ -1,0 +1,1 @@
+[Halftoning Evaluator dissertation](https://portal.idc.ac.il/en/schools/cs/research/Documents/HalftoneEvaluator.pdf)
