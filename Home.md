@@ -4,7 +4,7 @@ The Halftoning evaluator is a simulation tool for halftoning algorithm designers
 The following figure describes the high-level design of the simulator:
 
 
-
+![High Level Design](https://github.com/shnizelsh/halftoning-evaluator/blob/master/high_level_design.png)
 
 
 
