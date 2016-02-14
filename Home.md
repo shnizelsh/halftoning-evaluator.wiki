@@ -1,4 +1,4 @@
-# Halftoning evaluator Wiki
+# Halftoning Evaluator Wiki
 
 The Halftoning evaluator is a simulation tool for halftoning algorithm designers and academic researchers. The tool is designed to provide an effective benchmark for the sensitivity of the examined halftoning algorithms to distortions that could happen during the printing process. In fact, the simulator establishes the foundation for many types of simulations which can evaluate halftoning algorithms. The Simulator is implemented in MATLAB which might be the most convenient way to test halftoning algorithms.
 The following figure describes the high-level design of the simulator:
@@ -32,10 +32,8 @@ During the simulation the configured halftoning algorithms will run on the defin
 
 After performing the printing process the simulator will run the evaluations on the printed results. The following table describes the evaluations:
 
-Image type	Evaluations
-Natural images	Similarity
-Plain single color images	Graininess
-	Banding meter
+* Natural images	- Similarity
+* Plain single color images - Graininess & Banding meter
 
 The simulation results are being saved to results.csv file in the “results” directory. For each test, the parameters and evaluation scores are being saved.
 In addition, the images created during the simulations are also saved in the “results” directory.
