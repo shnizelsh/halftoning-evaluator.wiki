@@ -83,13 +83,14 @@ The Simulator contains a default algorithms list, including algorithms from the 
 
 Review get_default_config.m file to see the default values for the various parameters.
 You may want to modify a few of them according to your needs. 
-Source code and additional information:
+
+## Source code and additional information:
 
 https://github.com/shnizelsh/halftoning-evaluator/
 
 https://github.com/shnizelsh/halftoning-evaluator/wiki
 
-### Author:
+## Author:
  
 It was created by Ariel Shmerling under supervision of Prof. Yacov Hel-Or and Dr. Carl Staelin, as part of the fulfillment of the requirements for the Degree of Master of Science (M.Sc.) Research Track in Computer Science school of IDC Herzliya 
 
